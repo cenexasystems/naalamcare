@@ -2,7 +2,8 @@ import { MapPin, Clock, Phone, Mail } from "lucide-react";
 import { applyModeShopDetails, getModeSettings, getSettings } from "@/lib/db/queries";
 import { APP_NAME } from "@/lib/mode";
 
-export const dynamic = "force-dynamic";
+// Shop contact details change rarely; keep this public directory warm between edits.
+export const revalidate = 60;
 
 /* Public store page. Every detail comes from Settings → Shop Details, so
    nothing is shown until the owner has filled it in. */
